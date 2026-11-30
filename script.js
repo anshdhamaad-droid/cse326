@@ -118,7 +118,7 @@ vehicleButtons.forEach(function(button) {
 
         // Return to main page
 
-        window.location.href = "mainpage.html";
+        window.location.href = "index.html";
 
     });
 
